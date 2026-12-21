@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Noventra - Local datasets and simulation outputs
+/data/input/*
+/data/output/*
+/baseline/
+/runs/
+
+# Preserve directory placeholders
+!/data/input/.gitkeep
+!/data/output/.gitkeep
+
+# Local operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
