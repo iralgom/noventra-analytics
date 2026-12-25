@@ -1,0 +1,11 @@
+# Noventra Analytics - Line ending normalization
+
+* text=auto
+
+*.py text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.ipynb text eol=lf
+*.sql text eol=lf
+*.md text eol=lf
+*.txt text eol=lf

@@ -1,0 +1,4 @@
+policy_id,policy_version,policy_name,strategy,valid_from,valid_to,is_current
+POL-01,1,Equilibrio,equilibrium,2022-01-01,2024-07-29,False
+POL-02,2,Expansion,expansion,2024-07-29,2025-07-29,False
+POL-03,3,Optimizacion,optimization,2025-07-29,,True
